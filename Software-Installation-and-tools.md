@@ -23,7 +23,11 @@ if everything did please to do as a command as below 👍
 
 `Started on port 5000`
 
-`Database has connection successfully`
+`Database has a connection successfully`
+
+If you have any problem or issue please leave a message I try to invigorate and help to next time.
+
+I hope you have fun don't worry about issue please funny
 
 
 
