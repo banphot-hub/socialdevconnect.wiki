@@ -30,7 +30,7 @@ You can use `http://localhost:5000/api-docs` for access swagger API-document on 
 **Remark:**
 * don't forget change port for MongoDB on folder config/config.js to your MongoDB configuration
 
-If you have any problem or issue please leave a message I try to invigorate and help to next time.
+If you have any problem or issue please leave a message in issues blog. I try to invigorate and help next time.
 
 I hope you have fun don't worry about issue please funny
 
