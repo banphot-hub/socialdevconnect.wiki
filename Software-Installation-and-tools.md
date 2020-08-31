@@ -25,9 +25,16 @@ if everything did please to do as a command as below 👍
 
 `Database has a connection successfully`
 
+You can use `http://localhost:5000/api-docs` for access swagger API-document on the browser and you can try IT on that.
+
+**Remark:**
+* don't forget change port for MongoDB on folder config/config.js to your MongoDB configuration
+
 If you have any problem or issue please leave a message I try to invigorate and help to next time.
 
 I hope you have fun don't worry about issue please funny
+
+
 
 
 
